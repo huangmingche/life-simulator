@@ -1,0 +1,3 @@
+[submodule "dshfast"]
+	path = .submodules/dshfast
+	url = https://github.com/dshfast/dshfast.git
